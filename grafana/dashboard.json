@@ -1,0 +1,82 @@
+{
+  "dashboard": {
+    "id": null,
+    "uid": "health-iot-overview",
+    "title": "Healthcare IoT \u2013 Overview",
+    "tags": [
+      "healthcare",
+      "iot",
+      "zabbix"
+    ],
+    "timezone": "browser",
+    "schemaVersion": 39,
+    "version": 1,
+    "panels": [
+      {
+        "type": "graph",
+        "title": "Heart Rate (bpm)",
+        "targets": [
+          {
+            "refId": "A",
+            "group": {
+              "filter": "simulated-iot-1"
+            },
+            "application": {
+              "filter": ""
+            },
+            "host": {
+              "filter": "simulated-iot-1"
+            },
+            "item": {
+              "filter": "Heart Rate"
+            },
+            "mode": 0,
+            "options": {
+              "showDisabledItems": false
+            },
+            "datasource": {
+              "type": "alexanderzobnin-zabbix-datasource",
+              "uid": "zbx"
+            }
+          }
+        ],
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "type": "graph",
+        "title": "SpO2 (%)",
+        "targets": [
+          {
+            "refId": "A",
+            "group": {
+              "filter": "simulated-iot-1"
+            },
+            "host": {
+              "filter": "simulated-iot-1"
+            },
+            "item": {
+              "filter": "SpO2"
+            },
+            "mode": 0,
+            "datasource": {
+              "type": "alexanderzobnin-zabbix-datasource",
+              "uid": "zbx"
+            }
+          }
+        ],
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 12,
+          "y": 0
+        }
+      }
+    ]
+  },
+  "overwrite": true
+}

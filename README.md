@@ -71,3 +71,12 @@ It provisions:
 - Zabbix Web: http://localhost
 - Grafana: http://localhost:3000
 - SNMP Sim device: 127.0.0.1:161 (inside the compose network it's `snmpsim:161`)
+
+
+## Windows (Docker Desktop) Tips
+- Ensure **Docker Desktop** is running (the named pipe error usually means it isn't).
+- Use **WSL2 backend** (Settings → General → "Use the WSL 2 based engine").
+- If GHCR pulls are blocked, this project now uses a **local SNMP simulator** image. No login needed.
+
+## Local SNMP Simulator
+The `snmp-sim` service builds from `snmp/sim/` using `pysnmp`. No external registry required.
